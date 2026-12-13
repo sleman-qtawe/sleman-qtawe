@@ -13,7 +13,7 @@
     </td>
     <td>
 <pre>
-sleman qtawe
+Sleman Qtawe 
 ------------
 Role: Tier 1 @ Dell
 Study: B.Sc. CS | Software Eng.
