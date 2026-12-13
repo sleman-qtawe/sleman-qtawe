@@ -13,9 +13,9 @@
     </td>
     <td>
 <pre>
-sleman@qtawe
+sleman qtawe
 ------------
-Role: Tech Support @ Dell
+Role: Tier 1 @ Dell
 Study: B.Sc. CS | Software Eng.
 Code: C++, Python, Java, C#, SQL
 OS: Linux, Windows
