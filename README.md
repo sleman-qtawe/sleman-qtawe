@@ -1,16 +1,28 @@
-## Hi there 👋
-
-<!--
-**sleman-qtawe/sleman-qtawe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td>
+<pre>
+       .--.
+      |o_o |
+      |:_/ |
+     //   \ \
+    (|     | )
+   /'\_   _/`\
+   \___)=(___/
+</pre>
+    </td>
+    <td>
+<pre>
+sleman@qtawe
+------------
+Role: Tech Support @ Dell
+Study: B.Sc. CS | Software Eng.
+Code: C++, Python, Java, C#, SQL
+OS: Linux, Windows
+Email: slemanqtawe@outlook.com
+GitHub: github.com/slemanq
+LinkedIn: linkedin.com/in/sleman-qtawe
+</pre>
+    </td>
+  </tr>
+</table>
